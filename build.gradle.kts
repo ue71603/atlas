@@ -31,7 +31,7 @@ subprojects {
             property(
                 "sonar.exclusions",
                 "**/node_modules/**,**/*.spec.ts,**/*.module.ts,**/*.routes.ts,**/karma.conf.js," +
-                        "**/instana.js,**/polyfills.ts,**/cypress/**,**/db/migration/**/*,**/*.kts"
+                        "**/instana.js,**/polyfills.ts,**/cypress/**,**/db/migration/**/*,**/*.kts, build/**/*"
             )
         }
     }
@@ -42,7 +42,8 @@ subprojects {
                 property("sonar.projectVersion", project.version)
                 property(
                     "sonar.exclusions",
-                    "**/node_modules/**,**/*.spec.ts,**/*.module.ts,**/*.routes.ts,**/karma.conf.js,**/*.kts"
+                    "**/node_modules/**,**/*.spec.ts,**/*.module.ts,**/*.routes.ts,**/karma.conf.js,**/*.kts," +
+                            "components/coverage/**/*,coverage/**/*"
                 )
                 property("sonar.sources", "./")
                 property("sonar.language", "ts")
